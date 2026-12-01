@@ -1,0 +1,1 @@
+let e=function(e){return e.LECTURE=`Лекция`,e.SEMINAR=`Семинар`,e.EXAM=`Экзамен`,e.CONSULTATION=`Консультация`,e.CREDIT=`Зачет`,e.MILITARY_TRAINING=`Военная подготовка`,e.SEMINAR_AND_LECTURE=`Семинар + лекция`,e.SEMINAR_AND_CREDIT=`Семинар + зачёт`,e}({}),t=function(e){return e.SUBSCRIPTION=`subscription`,e.SEARCH=`search`,e}({});export{e as n,t};

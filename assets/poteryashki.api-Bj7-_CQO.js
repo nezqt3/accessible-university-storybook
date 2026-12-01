@@ -1,0 +1,1 @@
+import"./baseApi-BPZvzhyQ.js";import"./errors-BAAp3gn3.js";import"./client-Bri3cQke.js";import{n as e,r as t,t as n}from"./poteryashki.api-CARGks03.js";export{n as poteryashkiApi,e as useCreatePoteryashkiPostMutation,t as useListPoteryashkiPostsQuery};

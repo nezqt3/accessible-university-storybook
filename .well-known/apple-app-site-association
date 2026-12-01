@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["5VRTCH9CQV.accessible-university-test"],
+        "components": [{ "/": "/bot/main/schedule/shared" }]
+      }
+    ]
+  }
+}
