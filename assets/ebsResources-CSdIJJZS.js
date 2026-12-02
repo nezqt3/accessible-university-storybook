@@ -1,1 +1,0 @@
-import"./errors-B5DisSag.js";import"./client-CQCGSNpG.js";import"./api-B8B02MxG.js";import{n as e,t}from"./ebsResources-CQI4iyjZ.js";export{e as getEbsResources};
