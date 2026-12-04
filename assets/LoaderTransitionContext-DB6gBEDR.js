@@ -1,0 +1,1 @@
+import{A as e}from"./iframe-D7yNJNn8.js";var t=e();const n=(0,t.createContext)(null);function r(){return(0,t.useContext)(n)}export{r as n,n as t};
