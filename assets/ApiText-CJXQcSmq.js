@@ -1,1 +1,0 @@
-import{t as e}from"./useApiText-BtoVoMvL.js";function t({children:t}){return e(t)}export{t};
