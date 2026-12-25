@@ -1,1 +1,0 @@
-import{t as e}from"./useApiText-BgEdxYcQ.js";function t({children:t}){return e(t)}export{t};
