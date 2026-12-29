@@ -1,0 +1,26 @@
+import"./preload-helper-DGWYlufl.js";import"./useTranslation-BI1JmxCG.js";import{A as e,t}from"./iframe-BhcHssTf.js";import"./react-dom-CBx-0hA3.js";import{i as n}from"./chunk-OE4NN4TA-BiHkmRG1.js";/* empty css           */import"./createLucideIcon-ancsRr1D.js";import"./check-B1pvcqpB.js";import"./chevron-down-9nzv2yv-.js";import"./chevron-left-CHJQOXqr.js";import"./chevron-right-Caaw5HUg.js";import"./circle-alert-CFF8Ubwn.js";import"./circle-check-Cw8JIT66.js";import"./info-CjJBW58c.js";import"./logo-dv-CoY1BUYm.js";import"./search-CBLK6KtQ.js";import"./Alert-CmV25dUj.js";import"./x-DD8oDhDg.js";import"./motion-CRZH9WoR.js";import"./NavigationTransitionContext-DOZHQ9hr.js";import"./BackButton-YGr4twVr.js";import"./BackButton-CfAOlUE6.js";import"./InlineSpinner-D65ykABH.js";import"./InlineSpinner-DNzDDKiE.js";import"./Button-Ckz_L74y.js";import"./Button-BZuW4Qra.js";import"./IconButton-CXDdv2lu.js";import"./IconButton-Y0aEXR-A.js";import"./ModalCloseContext-CyYanbHR.js";import"./CloseButton-Bb4ID6D4.js";import"./CloseButton-CtKIHW8C.js";import"./Pressable-BXazRsok.js";import"./Pressable-BIvilC0h.js";import"./Badge-C0jfMuf-.js";import"./Badge-DYoVjKRh.js";import"./use-reduced-motion-BJStesAx.js";import"./ModalOverlay-BPyAtBLc.js";import"./AnimatePresence-BPNu9kto.js";import"./LoaderTransitionContext-BH-u5WrC.js";import"./BlurTransition-QMBlLim-.js";import"./BlurTransition-DqTAlQFr.js";import"./Card-BrY0V4Lk.js";import"./Card-DL18jfIZ.js";import{n as r}from"./Typography-CzvQNkHM.js";import"./Typography-C8qSOXNy.js";import"./Alert-Dud1_Fzi.js";import"./ActionBanner-HqQFxQbP.js";import"./AsyncContentTransition-DKrVupO2.js";import"./AsyncContentTransition-DOMO8pY7.js";import"./EmptyState-IQee5IY7.js";import"./EmptyState-Cbkh9yGG.js";import"./ErrorState-CiYrJ1bq.js";import"./TopLevelTabTransition-CVdQ4ZGZ.js";import"./Spinner--pf5QcQi.js";import"./Loader-BSvQ7dCm.js";import"./Loader-BAYnvDwX.js";import"./LoaderTransition-D5JWfonw.js";import"./NotificationStatus-D-Rb6LMC.js";import"./PageLoadingFallback-BqLovMIc.js";import"./Skeleton-5_T0cMN9.js";import"./Skeleton-DUnX2gG4.js";import"./Checkbox-BufWN-oQ.js";import"./Checkbox-HOX_UdHE.js";import"./FormField-dCOjZaq7.js";import"./FormField-BG-Z7xcq.js";import"./Input-E-nsYUac.js";import"./Input-DU_Erg2N.js";import"./OtpInput-ynTGh1Ch.js";import"./OtpInput-3GhbDb9n.js";import"./Select-rN20d0Zf.js";import"./Modal-CA7_-NI0.js";import"./ModalHeader-DlqQdH2Q.js";import"./ModalHeader-cNA9CKDF.js";import"./Select-XjaTjXVk.js";import"./Switch-DwyIm3iY.js";import"./Switch-DrH4QoKg.js";import"./Textarea-CVTAkcNJ.js";import"./Textarea-zm4Aw_3u.js";import"./Grid-7BfcICo_.js";import"./Grid-DdLCNb4N.js";import"./Inline-ByeroBV7.js";import"./Inline-7kUgBZ42.js";import"./Layout-DWWf6lm8.js";import"./Layout-9qbyFOfs.js";import"./Stack-BPGMkESH.js";import"./Stack-DCK1uUDO.js";import"./Pagination-wTHQ32rw.js";import"./Pagination-BYe6TPdR.js";import"./Tabs-NMJRV2aS.js";import"./Tabs-C0dcJ1GW.js";import"./DatePickerModal-CNsdvOe9.js";import"./DatePickerModal-BXQUqVT6.js";import"./TicketCodeModal-CSw05jFX.js";import"./routePreload-BSw2WcCn.js";import{t as i}from"./DashboardTabs-CBLyOnB3.js";var a=e(),o=t();function s({path:e=`/main/schedule`,helpInitiallyOpen:t=!1}){let[s,c]=(0,a.useState)(t);return(0,o.jsxs)(n,{initialEntries:[e],children:[(0,o.jsxs)(r,{tone:`soft`,children:[`Выбирайте разделы навигации. `,s?`Открыто действие «Помощь».`:``]}),(0,o.jsx)(i,{isHelpOpen:s,onOpenChat:()=>c(!0),onPreloadChat:()=>{}})]})}var c={title:`Navigation/BottomNavigation`,component:s};const l={},u={args:{path:`/main/home`}},d={args:{path:`/main/news`}},f={args:{path:`/main/profile`}},p={args:{path:`/main/home`,helpInitiallyOpen:!0}},m={globals:{theme:`dark`}},h={globals:{textScale:`large`}};l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{}`,...l.parameters?.docs?.source}}},u.parameters={...u.parameters,docs:{...u.parameters?.docs,source:{originalSource:`{
+  args: {
+    path: "/main/home"
+  }
+}`,...u.parameters?.docs?.source}}},d.parameters={...d.parameters,docs:{...d.parameters?.docs,source:{originalSource:`{
+  args: {
+    path: "/main/news"
+  }
+}`,...d.parameters?.docs?.source}}},f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  args: {
+    path: "/main/profile"
+  }
+}`,...f.parameters?.docs?.source}}},p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  args: {
+    path: "/main/home",
+    helpInitiallyOpen: true
+  }
+}`,...p.parameters?.docs?.source}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  globals: {
+    theme: "dark"
+  }
+}`,...m.parameters?.docs?.source}}},h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  globals: {
+    textScale: "large"
+  }
+}`,...h.parameters?.docs?.source}}};const g=[`Schedule`,`Services`,`News`,`Profile`,`HelpOverlayActive`,`Dark`,`LargeText`];export{m as Dark,p as HelpOverlayActive,h as LargeText,d as News,f as Profile,l as Schedule,u as Services,g as __namedExportsOrder,c as default};
